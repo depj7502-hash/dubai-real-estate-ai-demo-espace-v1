@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espace Real Estate | AI Luxury Upgrade</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:italic,wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --espace-red: #FE4D51;
+            --black: #000000;
+            --white: #FFFFFF;
+            --gray: #1a1a1a;
+            --light-gray: #f5f5f5;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--black);
+            color: var(--white);
+            overflow-x: hidden;
+        }
+
+        .navbar {
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            display: block;
+            font-size: 10px;
+            font-weight: 300;
+            letter-spacing: 4px;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        h1 {
+            font-size: 60px;
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .serif-italic {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: var(--espace-red);
+            text-transform: none;
+        }
+
+        .sub-headline {
+            font-size: 18px;
+            font-weight: 300;
+            margin-top: 20px;
+            max-width: 600px;
+            color: var(--light-gray);
+        }
+
+        /* AI Concierge Widget */
+        .ai-widget {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            width: 350px;
+            background: var(--gray);
+            border: 1px solid var(--espace-red);
+            border-radius: 15px;
+            box-shadow: 0 20px 50px rgba(254, 77, 81, 0.2);
+            overflow: hidden;
+            z-index: 1000;
+            animation: slideUp 1s ease-out;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(100px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .ai-header {
+            background: var(--espace-red);
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .ai-avatar {
+            width: 40px;
+            height: 40px;
+            background: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--espace-red);
+        }
+
+        .ai-status {
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .ai-status span {
+            display: block;
+            font-size: 10px;
+            font-weight: 300;
+            opacity: 0.8;
+        }
+
+        .ai-body {
+            padding: 20px;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            overflow-y: auto;
+        }
+
+        .message {
+            padding: 12px 15px;
+            border-radius: 10px;
+            font-size: 13px;
+            max-width: 85%;
+        }
+
+        .bot {
+            background: #2a2a2a;
+            align-self: flex-start;
+            border-bottom-left-radius: 2px;
+        }
+
+        .user {
+            background: var(--espace-red);
+            align-self: flex-end;
+            border-bottom-right-radius: 2px;
+        }
+
+        .ai-footer {
+            padding: 15px;
+            background: #111;
+            display: flex;
+            gap: 10px;
+        }
+
+        input {
+            background: transparent;
+            border: 1px solid rgba(255,255,255,0.1);
+            color: white;
+            padding: 8px 12px;
+            border-radius: 5px;
+            flex: 1;
+            outline: none;
+        }
+
+        .send-btn {
+            background: var(--espace-red);
+            border: none;
+            color: white;
+            padding: 0 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .badge {
+            background: var(--espace-red);
+            color: white;
+            padding: 5px 15px;
+            font-size: 12px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            ESPACE
+            <span>REAL ESTATE</span>
+        </div>
+        <div style="font-size: 12px; letter-spacing: 1px;">MENU ☰</div>
+    </nav>
+
+    <section class="hero">
+        <div class="badge">AWARD-WINNING AGENCY</div>
+        <h1>Your <span class="serif-italic">Dubai</span> Journey,<br>Reimagined.</h1>
+        <div class="sub-headline">
+            Experience the standard of excellence in Emirates Hills, Palm Jumeirah, and beyond. Now powered by 24/7 AI Concierge.
+        </div>
+    </section>
+
+    <!-- AI CONCIERGE WIDGET -->
+    <div class="ai-widget">
+        <div class="ai-header">
+            <div class="ai-avatar">AI</div>
+            <div class="ai-status">
+                Elite Concierge
+                <span>Online | Multilingual (50+ Languages)</span>
+            </div>
+        </div>
+        <div class="ai-body">
+            <div class="message bot">
+                Good evening. I am Espace's Luxury Agent. I know every detail of our properties in <strong>Palm Jumeirah</strong> and <strong>Emirates Hills</strong>. How may I assist you today?
+            </div>
+            <div class="message user">
+                Tell me about available villas in the Palm with private beach access.
+            </div>
+            <div class="message bot">
+                Excellent choice. We currently have an exclusive listing on <strong>Frond N</strong>. 6 bedrooms, custom Italian finish, and 120ft of private beach. Would you like the floor plans?
+            </div>
+        </div>
+        <div class="ai-footer">
+            <input type="text" placeholder="Inquire about property...">
+            <button class="send-btn">➔</button>
+        </div>
+    </div>
+
+</body>
+</html>
